@@ -1,0 +1,51 @@
+CUSTOMER_ID,NAME,EMAIL,PHONE,GENDER,DOB,ADDRESS,CITY,STATE,ZIP_CODE,ACCOUNT_STATUS,BALANCE,CREATED_TS,UPDATED_TS
+200001,John Smith,john.smith@email.com,9876543210,M,12/4/1985,12 Baker St,New York,NY,10001,ACTIVE,12500.5,10/1/2025 9:12,1/12/2024 10:15
+200002,Mary Johnson,mary.johnson@email.com,9123456780,F,30-11-1990,45 King Ave,Chicago,IL,60601,ACTIVE,9800,14-02-2023 11:20,22-11-2024 08:45
+200003,Robert Brown,robert.brown@email,9988776655,M,25-07-2001,78 Queen Rd,Dallas,TX,75201,ACTIVE,15400.75,1/3/2023 14:55,30-10-2024 09:00
+200004,David Lee,david.lee@email.com,9988776655Ab,M,1982-02-29,90 Pine St,San Jose,CA,95101,ACTIVE,5000,18-03-2023 08:10,15-09-2024 12:30
+200005,Linda White,linda.white@email.com,987654321A,F,14-09-1975,23 Oak Dr,Phoenix,AZ,85A01,INACTIVE,0,5/4/2023 10:00,20-08-2024 15:15
+200006,Michael Green,michael.green@email.com,9998887776,M,1988-13-01,67 Maple Ln,Denver,CO,80202,ACTIVE,7800.3,9/5/2023 9:45,5/12/2024 18:00
+200007,Patricia Hall,patricia.hall@email.com,9988776655,F,19-05-1983,11 Elm St,Boston,MA,2108,CLOSED,250,1/6/2023 13:00,10/7/2024 7:07
+200008,James King,james.king@email.com,9876543210,M,10/12/1970,88 Cedar Blvd,Seattle,WA,98101,ACTIVE,30000,15-06-2023 12:12,1/10/2024 11:11
+200009,Barbara Scott,barbara.scott@,9876543210,F,1992-06-31,99 Birch Rd,Miami,FL,33101,ACTIVE,4200,4/7/2023 10:10,11/11/2024 9:09
+200010,William Young,william.young@email.com,9876543210,M,5/1/1986,10 Spruce St,Atlanta,GA,30301,ACTIVE,15999.99,20-07-2023 14:30,25-12-2024 00:00
+200011,Elizabeth Adams,elizabeth.adams@email.com,mas,F,22-03-1989,77 Willow Way,Austin,TX,73301,ACTIVE,8600,1/8/2023 9:00,9/9/2022 9:09
+200012,Joseph Baker,joseph.baker@email.com,9876543210,M,17-08-1979,33 Poplar St,Columbus,OH,43004,ACTIVE,-500,18-08-2023 16:45,6/6/2024 6:06
+200013,Thomas Nelson,thomas.nelson@email.com,9999999999,M,2/11/1965,55 Ash Ave,Detroit,MI,48201,ACTIVE,45000,1/9/2023 8:00,5/5/2024 5:05
+200014,Christopher Carter,christopher.carter@email.com,8887776665,F,abcd-ef-gh,66 Palm St,Orlando,FL,32801,ACTIVE,7200,15-09-2023 12:00,INVALID_TS
+200015,Daniel Mitchell,daniel.mitchell@email.com,9876543210,M,18-04-1991,,San Diego,CA,92101,ACTIVE,0,1/10/2023 7:30,3/3/2024 3:03
+200016,Paul Perez,paul.perez@email.com,7776665554,M,9/7/1984,12 Sunset Blvd,Los Angeles,CA,90001,INACTIVE,300.25,10/10/2023 10:10,2/2/2024 2:02
+200017,Mark Roberts,mark.roberts@email.com,6665554443,M,1/10/1980,91 Ocean Dr,Miami,FL,33139,ACTIVE,18000,25-10-2023 11:11,1/1/2024 1:01
+200018,Donald Turner,donald.turner@email.com,5554443332,M,21-06-1976,101 Hill Rd,Boise,ID,83701,CLOSED,50,1/11/2023 8:08,12/12/2023 12:12
+200019,George Phillips,george.phillips@email.com,4443332221,M,14-02-1987,9 Lake View,Madison,WI,53703,ACTIVE,9900.9,15-11-2023 15:15,4/4/2024 4:04
+200020,Kenneth Campbell,kenneth.campbell@email,3332221110,M,5/9/1993,77 Ridge Rd,Albany,NY,12207,ACTIVE,1200,1/12/2023 6:00,8/8/2022 8:08
+200021,Steven Parker,steven.parker@email.com,2221110009,M,25-12-1981,44 Park St,Newark,NJ,7102,ACTIVE,8700,1/1/2024 9:09,10/10/2024 10:10
+200022,Edward Evans,edward.evans@email.com,1110009998,M,3/3/1974,56 Market Rd,Salem,OR,97301,ACTIVE,23000,10/1/2024 10:00,11/11/2024 11:11
+200023,Brian Edwards,brian.edwards@email.com,2221113456,M,8/8/1989,99 High St,Portland,ME,4101,ACTIVE,6400,20-01-2024 12:12,9/9/2024 9:09
+200024,Ronald Collins,ronald.collins@email.com,9998887776,M,15-05-1977,22 River Rd,Trenton,NJ,8608,INACTIVE,0,1/2/2024 8:00,8/8/2024 8:08
+200025,Anthony Stewart,anthony.stewart@email.com,8887776665,M,30-01-1969,11 Lake St,Syracuse,NY,13202,ACTIVE,51000,10/2/2024 14:14,12/12/2024 12:12
+200026,Kevin Sanchez,kevin.sanchez@email.com,7776665554,M,11/4/1982,35 Valley Rd,El Paso,TX,79901,ACTIVE,11000,20-02-2024 15:15,1/11/2024 1:01
+200027,Jason Morris,jason.morris@email.com,6665554443,M,19-07-1995,8 Hilltop Dr,Reno,NV,89501,ACTIVE,500,1/3/2024 16:16,7/7/2024 7:07
+200028,Jeffrey Rogers,jeffrey.rogers@email.com,5554443332,M,1990-02-29,19 Forest Ln,Salinas,CA,93901,ACTIVE,3200,10/3/2024 10:10,INVALID_DATE
+200029,Ryan Reed,ryan.reed@email.com,4443332221,M,10/10/1986,70 Creek Rd,Plano,TX,75023,ACTIVE,7100,20-03-2024 11:11,11/11/2024 11:11
+200030,Gary Cook,gary.cook@email.com,3332221110,M,6/6/1972,14 Oak St,Fresno,CA,93701,CLOSED,0,1/4/2024 8:08,6/6/2024 6:06
+200031,Nicholas Morgan,nicholas.morgan@email.com,2221110009,M,9/9/1984,90 Bay Rd,Tampa,FL,33602,ACTIVE,8800,10/4/2024 9:09,9/9/2024 9:09
+200032,Eric Bell,eric.bell@email.com,1110009998,M,12/12/1988,65 Ridge Ave,Salem,MA,1970,ACTIVE,9500,20-04-2024 12:12,12/12/2024 12:12
+200033,Stephen Murphy,stephen.murphy@email.com,1239998887,M,27-03-1979,33 Cross Rd,Dover,DE,19901,ACTIVE,14000,1/5/2024 13:13,10/10/2024 10:10
+200034,Jonathan Bailey,jbailey@@email.com,9998887776,M,1/1/1991,88 Union St,Troy,NY,12180,ACTIVE,6700,10/5/2024 14:14,11/11/2024 11:11
+200035,Larry Rivera,larry.rivera@email.com,8887776665,M,5/5/1983,17 Maple Ave,Reading,PA,19601,ACTIVE,12500,20-05-2024 15:15,1/12/2024 1:01
+200036,Justin Cooper,justin.cooper@email.com,7776665554,M,11/11/1994,101 Hillcrest,Bend,OR,97701,ACTIVE,3100,1/6/2024 16:16,8/8/2024 8:08
+200037,Scott Richardson,scott.richardson@email.com,6665554443,M,7/7/1987,5 Canyon Rd,Flagstaff,AZ,86001,ACTIVE,8900,10/6/2024 10:10,9/9/2024 9:09
+200038,Brandon Cox,brandon.cox@email.com,5554443332,M,2/2/1975,66 Desert Rd,Yuma,AZ,85364,INACTIVE,200,20-06-2024 11:11,7/7/2024 7:07
+200039,Benjamin Howard,benjamin.howard@email.com,4443332221,M,18-08-1981,29 Cliff St,Durham,NC,27701,ACTIVE,17700,1/7/2024 12:12,12/12/2024 12:12
+200040,Samuel Ward,samuel.ward@email.com,3332221110,M,4/4/1996,74 Brook Rd,Ithaca,NY,14850,ACTIVE,900,10/7/2024 13:13,8/8/2024 8:08
+200041,Gregory Torres,gregory.torres@email.com,2221110009,M,6/6/1989,41 Vine St,Salinas,CA,93905,ACTIVE,5400,20-07-2024 14:14,11/11/2024 11:11
+200042,Frank Peterson,frank.peterson@email.com,1110009998,M,29-09-1973,19 Ridge Rd,Bismarck,ND,58501,ACTIVE,22000,1/8/2024 15:15,1/12/2024 1:01
+200043,Alexander Gray,alex.gray@email.com,8009998887,M,31-12-1985,92 Sunset Blvd,Santa Monica,CA,90401,ACTIVE,13300,10/8/2024 16:16,10/10/2024 10:10
+200044,Patrick Ramirez,patrick.ramirez@email.com,9998887776,M,15-01-1978,63 Palm Ave,San Antonio,TX,78205,CLOSED,100,20-08-2024 17:17,9/9/2024 9:09
+200045,Jack James,jack.james@email.com,8887776665,M,1992-02-30,28 Hill St,Concord,NH,3301,ACTIVE,4500,1/9/2024 8:08,INVALID_TS
+200046,Dennis Watson,dennis.watson@email.com,7776665554,M,20-10-1986,85 Shore Rd,Newport,RI,2840,ACTIVE,9900,10/9/2024 9:09,12/12/2024 12:12
+200047,Jerry Brooks,jerry.brooks@email.com,6665554443,M,4/4/1980,14 Ridge St,Laramie,WY,82070,ACTIVE,8000,20-09-2024 10:10,11/11/2024 11:11
+200048,Tyler Kelly,tyler.kelly@email.com,5554443332,M,7/7/1997,67 Meadow Rd,Bozeman,MT,59715,ACTIVE,600,1/10/2024 11:11,1/12/2024 1:01
+200049,Aaron Sanders,aaron.sanders@email.com,4443332221,M,3/3/1983,23 Cedar St,Lincoln,NE,68508,ACTIVE,10500,10/10/2024 12:12,11/11/2024 11:11
+200050,Jose Price,jose.price@email.com,3332221110,M,6/6/1976,91 Maple Rd,Cheyenne,WY,82001,ACTIVE,16000,20-10-2024 13:13,12/12/2024 12:12
